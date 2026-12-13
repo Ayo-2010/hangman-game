@@ -2,6 +2,14 @@
 
 A word guessing game with 40 words, on-screen keys and a chalk drawn gallows.
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## Features
 
 - 40 words with hints
